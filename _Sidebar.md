@@ -1,2 +1,4 @@
-This is number 1
+**What is Enigma-dev?**
+
+[**How to install enigma-dev for different platforms**]{Install "wikilink"}
 
