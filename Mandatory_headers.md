@@ -1,0 +1,1 @@
+1.  REDIRECT [Mandatory header](Mandatory_header "wikilink")

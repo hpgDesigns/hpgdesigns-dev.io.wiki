@@ -1,0 +1,1 @@
+1.  REDIRECT [Input](Input "wikilink")

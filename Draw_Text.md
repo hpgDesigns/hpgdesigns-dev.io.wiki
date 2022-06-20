@@ -1,0 +1,1 @@
+1.  REDIRECT [draw_text](draw_text "wikilink")

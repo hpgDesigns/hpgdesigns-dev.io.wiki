@@ -1,0 +1,22 @@
+  - navigation
+      - Main_Page|Main page
+      - Special:RecentChanges|Recent changes
+      - Special:AllPages|All pages
+      - Special:Categories|All categories
+      - Special:Random|Random page
+      - helppage|Wiki Help
+  - ENIGMA
+      - <http://www.enigma-dev.org/> | Home
+      - <http://enigma-dev.org/forums> | Forums
+      - <http://enigma-dev.org/download.htm> | Download
+      - <http://enigma-dev.org/edc> | The EDC Games
+      - <http://enigma-dev.org/tracker> | ENIGMA Tracker
+      - <https://github.com/enigma-dev/enigma-dev> | ENIGMA Revision
+  - Other
+      - <http://enigma-dev.org/forums/index.php?board=45.0> | IRC Chat
+      - <https://github.com/IsmAvatar/LateralGM/issues> | LGM Issues
+      - <https://github.com/IsmAvatar/LateralGM> | LGM Revision
+      - Resource_links | Resource Links
+  - SEARCH
+  - TOOLBOX
+  - LANGUAGES

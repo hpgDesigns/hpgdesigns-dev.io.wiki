@@ -1,0 +1,1 @@
+These are the actions found in Game Maker.

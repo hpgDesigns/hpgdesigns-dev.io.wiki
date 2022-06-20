@@ -1,0 +1,1 @@
+1.  REDIRECT [DirectX\#DirectShow](DirectX#DirectShow "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [Sprite](Sprite "wikilink")

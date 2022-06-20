@@ -1,0 +1,1 @@
+1.  REDIRECT [data type](data_type "wikilink")

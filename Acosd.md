@@ -1,0 +1,1 @@
+1.  REDIRECT [arccosd](arccosd "wikilink")

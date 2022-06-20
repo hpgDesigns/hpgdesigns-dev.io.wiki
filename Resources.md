@@ -1,0 +1,1 @@
+1.  REDIRECT [Resource](Resource "wikilink")

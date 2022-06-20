@@ -1,0 +1,1 @@
+1.  REDIRECT [Alarm event](Alarm_event "wikilink")

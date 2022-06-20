@@ -1,0 +1,1 @@
+1.  redirect [LateralGM](LateralGM "wikilink")

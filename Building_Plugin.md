@@ -1,0 +1,1 @@
+1.  REDIRECT [Plugin:Building](Plugin:Building "wikilink")

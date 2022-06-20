@@ -1,0 +1,1 @@
+Steam is a digital distribution platform by Valve corporation.

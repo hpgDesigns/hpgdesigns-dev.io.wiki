@@ -1,0 +1,1 @@
+A famous painter known for such creations as the Mona Lisa.

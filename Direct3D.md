@@ -1,0 +1,1 @@
+1.  REDIRECT [DirectX\#Direct3D](DirectX#Direct3D "wikilink")

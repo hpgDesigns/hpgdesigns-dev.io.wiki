@@ -1,0 +1,1 @@
+1.  REDIRECT [arctand](arctand "wikilink")

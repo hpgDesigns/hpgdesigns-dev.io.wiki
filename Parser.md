@@ -1,0 +1,13 @@
+In the design of [ENIGMA's compiler](ENIGMA_Compiler "wikilink"), the
+[parser](parser "wikilink") is the collection of sources responsible for
+translating [EDL](EDL "wikilink") into [C++](C++ "wikilink"). For
+efficiency reasons, the parser is divided into four segments that are
+unidirectionally
+dependent.
+
+|                                                    |                                                                                                                                                                                                                                                                                                                                   |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [C Parser](Parser:C_parser "wikilink")             | Reads C headers to determine available functions, types, and macros. This parser has no dependencies.                                                                                                                                                                                                                             |
+| [Type resolver](Parser:Type_resolver "wikilink")   | A stack-based parser meant to determine the type of a given expression based on the results of the C parser.                                                                                                                                                                                                                      |
+| [Syntax checker](Parser:Syntax_checker "wikilink") | A lexless pass that reads over code to find simple syntax errors. It cannot determine errors in types due to ENIGMA's lax typing system, but by using results from the C parser, it can determine which statements are declarations and which functions are passed the correct number of parameters.                              |
+| [Formatter](Parser:Formatter "wikilink")           | A parser/lexer designed to add missing marks of punctuation, including parentheses around [control statements](Control_statement "wikilink"), missing semicolons, missing colons (after [case labels](Control_statement#case_label "wikilink") and in [ternary operators](EDL#Operators "wikilink")), and in some cases, spacing. |

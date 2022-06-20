@@ -1,0 +1,1 @@
+Optimized version of the main page background.

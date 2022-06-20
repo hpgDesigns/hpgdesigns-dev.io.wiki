@@ -1,0 +1,77 @@
+The recommended way to install ENIGMA on Debian and Ubuntu Linux is by using the source code. Debian users should follow the instructions below.
+
+'''Arch Linux''' users can follow the [[Install:Arch_Linux|Arch Linux Installation instructions]].
+
+Users who use '''Opensuse''' and/or its derivatives can follow this link [[Opensuse_Setup]].
+
+* '''Check-out the ENIGMA repo''': The primary way to do this is by referring to the [[Install:Git|Git installation guide]]. In addition, there is an easier method for those of which whom use Debian or Ubuntu based distributions:<br />
+{| class="wikitable collapsible"
+! Easy method for Ubuntu and Debian users
+|-
+| On Ubuntu simply copy and paste this code into a file called "install.sh" and run it. Debian users should remove the add-apt-repository command. If it doesn't run make sure you have given it permission to be run as an executable.<br />
+<br /> 
+//#!/bin/bash
+<br />
+cd ~/<br /> 
+echo "Installing dependencies..."
+<br /> 
+sudo apt-get install wget git g++ make build-essential libprotobuf-dev protobuf-compiler zlib1g-dev libglew-dev libglm-dev libpng-dev libglu1-mesa-dev libopenal-dev libfluidsynth-dev libogg-dev libalure-dev libvorbisfile3 libvorbis-dev libbox2d-dev libdumb1-dev libsdl2-dev libfreetype6-dev libffi-dev libx11-dev libxrandr-dev libxinerama-dev libepoxy-dev default-jre default-jdk pkg-config rapidjson-dev libyaml-cpp-dev libboost-dev libboost-filesystem-dev libboost-system-dev libboost-program-options-dev libboost-iostreams-dev pulseaudio libpugixml-dev zenity kdialog
+<br /> 
+echo "Downloading Enigma..."
+<br />   
+git clone git://github.com/enigma-dev/enigma-dev.git  
+<br /> 
+cd enigma-dev  
+<br /> 
+echo "Downloading easy startup script..."
+wget https://pastebin.com/raw/aBAU4j3C -O start.sh
+<br /> 
+sed -i -e 's/\r$//' start.sh
+<br /> 
+echo "Correcting permissions..."<br /> 
+chmod +x start.sh<br /> 
+chmod +x install.sh<br /> 
+echo "Installing..."<br /> 
+./install.sh<br /> 
+echo "Rebuilding compiler..."<br /> 
+make clean<br /> 
+make<br /> 
+echo "Done, to start Enigma just run ~/enigma-dev/start.sh"
+</syntaxhighlight>
+|}
+
+== Install Dependencies ==
+* '''Prerequisites''': GNU GCC G++ Compiler, [[Revision control#Git|Git Client]], [[Java]]
+
+* '''The following dependencies will be installed for ENIGMA and the games it creates''':
+    sudo apt-get install wget git gcc-9 g++-9 make build-essential libprotobuf-dev protobuf-compiler protobuf-compiler-grpc
+                         libgrpc-dev libgrpc++ zlib1g-dev libglew-dev libglm-dev libpng-dev libglu1-mesa-dev libopenal-dev
+                         libfluidsynth-dev libogg-dev libalure-dev libvorbisfile3 libvorbis-dev libbox2d-dev libdumb1-dev libsdl2-dev
+                         libfreetype6-dev libffi-dev libx11-dev libxrandr-dev libxinerama-dev libepoxy-dev default-jre default-jdk
+                         pkg-config rapidjson-dev libyaml-cpp-dev libboost-dev libboost-filesystem-dev libboost-system-dev
+                         libboost-program-options-dev libboost-iostreams-dev pulseaudio libpugixml-dev zenity kdialog curl
+* '''These may be needed to be installed on end-users' computers that run your games''':
+    sudo apt-get install zlib1g-dev libglew-dev libglm-dev libpng-dev libglu1-mesa-dev libopenal-dev libfluidsynth-dev libogg-dev 
+                         libalure-dev libvorbisfile3 libvorbis-dev libbox2d-dev libdumb1-dev  libsdl2-dev libfreetype6-dev libffi-dev 
+                         libx11-dev libxrandr-dev libxinerama-dev zenity kdialog
+* '''End-users' won't need all of those dependencies, depending on the features used'''...
+
+Please start a topic on the [https://enigma-dev.org/forums/ forums] if you are unsure which dependencies your game needs.
+
+== Download ENIGMA ==
+'''ENIGMA can be downloaded using the following git command''':
+    git clone git://github.com/enigma-dev/enigma-dev.git
+
+== Install IDE + Plugin ==
+'''You will also need the LateralGM and ENIGMA plugin binaries'''; they can be installed 1 of 3 ways.
+
+1) You can install those automatically by running the install script in the enigma-dev folder:
+    cd ~/enigma-dev
+    ./install.sh
+
+2) Invoking python, (only if you have python 2.6 or python 3+ installed), on "install.py":
+    cd ~/enigma-dev
+    python install.py
+
+3) Or you can obtain them manually per [[Install:Extra_Packages|these instructions]].
+

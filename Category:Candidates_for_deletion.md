@@ -1,0 +1,1 @@
+This category contains articles related to candidates for deletion.

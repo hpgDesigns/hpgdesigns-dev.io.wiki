@@ -1,0 +1,3 @@
+The SHELL/ directory contains ENIGMA's main source files. This includes
+sources that have no dependencies on a particular platform, as well as
+many more grouped according to deployable platform/API. Th...

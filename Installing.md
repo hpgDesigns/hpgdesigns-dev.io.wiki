@@ -1,0 +1,1 @@
+1.  redirect [Install](Install "wikilink")

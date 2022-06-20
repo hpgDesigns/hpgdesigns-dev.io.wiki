@@ -1,0 +1,1 @@
+1.  redirect [switch()](switch\(\) "wikilink")

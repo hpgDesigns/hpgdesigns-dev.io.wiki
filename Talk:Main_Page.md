@@ -1,0 +1,1 @@
+1.  REDIRECT [Talk:Fuck u](Talk:Fuck_u "wikilink")

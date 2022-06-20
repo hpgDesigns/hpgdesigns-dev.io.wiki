@@ -1,0 +1,1 @@
+Automated bots perform task to mundane for the rest of us.

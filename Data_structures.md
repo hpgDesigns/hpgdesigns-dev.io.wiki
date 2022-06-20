@@ -1,0 +1,1 @@
+1.  REDIRECT [Data structure](Data_structure "wikilink")

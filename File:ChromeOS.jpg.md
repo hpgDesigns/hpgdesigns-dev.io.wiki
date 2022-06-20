@@ -1,0 +1,1 @@
+The official logo of the Chrome Operating System by Google.

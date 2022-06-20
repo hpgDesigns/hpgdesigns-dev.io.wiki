@@ -1,0 +1,1 @@
+1.  REDIRECT [arcsin](arcsin "wikilink")

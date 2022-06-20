@@ -1,0 +1,1 @@
+This category lists all the functions tagged as Game Maker functions.

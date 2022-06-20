@@ -1,0 +1,12 @@
+  - **ef_explosion**
+  - **ef_ring**
+  - **ef_ellipse**
+  - **ef_firework**
+  - **ef_smoke**
+  - **ef_smokeup**
+  - **ef_star**
+  - **ef_spark**
+  - **ef_flare**
+  - **ef_cloud**
+  - **ef_rain**
+  - **ef_snow**

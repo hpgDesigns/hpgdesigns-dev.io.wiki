@@ -1,0 +1,1 @@
+1.  REDIRECT [Vertex color](Vertex_color "wikilink")

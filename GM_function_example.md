@@ -1,0 +1,1 @@
+1.  REDIRECT [Function:Example](Function:Example "wikilink")

@@ -1,0 +1,1 @@
+1.  REDIRECT [Bureaucrat](Bureaucrat "wikilink")

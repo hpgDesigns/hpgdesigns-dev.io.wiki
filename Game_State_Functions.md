@@ -1,0 +1,1 @@
+This article is an overview of game state related functions.

@@ -1,0 +1,1 @@
+1.  redirect [Template:By whom](Template:By_whom "wikilink")

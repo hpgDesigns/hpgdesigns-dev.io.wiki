@@ -1,0 +1,1 @@
+1.  REDIRECT [Template:Better source](Template:Better_source "wikilink")

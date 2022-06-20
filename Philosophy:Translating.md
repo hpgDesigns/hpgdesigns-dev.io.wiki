@@ -1,0 +1,1 @@
+1.  redirect [Translating\#Rationale](Translating#Rationale "wikilink")

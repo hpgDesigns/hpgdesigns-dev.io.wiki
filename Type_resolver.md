@@ -1,0 +1,1 @@
+1.  redirect [parser:Type resolver](parser:Type_resolver "wikilink")

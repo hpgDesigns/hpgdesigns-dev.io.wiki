@@ -1,0 +1,1 @@
+1.  REDIRECT [Natural GM](Natural_GM "wikilink")

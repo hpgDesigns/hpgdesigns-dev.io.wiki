@@ -1,0 +1,1 @@
+`-3; Represents all objects. Can be used in a with construct to execute code on all active instances in the room. Can also be used in many functions in place of an object argument.`

@@ -1,0 +1,1 @@
+1.  REDIRECT [DirectX\#DirectPlay](DirectX#DirectPlay "wikilink")

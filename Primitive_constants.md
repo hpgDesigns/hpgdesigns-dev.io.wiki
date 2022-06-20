@@ -1,0 +1,9 @@
+  - pr_pointlist, point list
+  - pr_linelist, line list
+  - pr_trianglelist, triangle list
+  - pr_trianglestrip, triangle strip
+  - pr_trianglefan, triangle fan
+  - pr_lineloop, line loop
+  - pr_quadlist, quad list
+  - pr_quadstrip, quad strip
+  - pr_polygon, polygon

@@ -1,0 +1,1 @@
+1.  REDIRECT [LateralGM:Building](LateralGM:Building "wikilink")

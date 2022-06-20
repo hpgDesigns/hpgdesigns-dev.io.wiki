@@ -1,0 +1,1 @@
+Users are people who have registered with the wiki.

@@ -1,0 +1,1 @@
+1.  Redirect [Boolean](Boolean "wikilink")

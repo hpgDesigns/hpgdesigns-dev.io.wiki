@@ -1,0 +1,1 @@
+1.  REDIRECT [arctan](arctan "wikilink")

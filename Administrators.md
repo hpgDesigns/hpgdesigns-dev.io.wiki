@@ -1,0 +1,1 @@
+1.  REDIRECT [Administrator](Administrator "wikilink")

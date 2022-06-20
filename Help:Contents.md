@@ -1,0 +1,1 @@
+1.  REDIRECT [MediaWiki_help](MediaWiki_help "wikilink")

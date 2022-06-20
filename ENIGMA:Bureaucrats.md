@@ -1,0 +1,1 @@
+Bureaucrats grant user rights.
